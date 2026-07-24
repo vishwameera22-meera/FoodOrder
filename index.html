@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuickBite - Food Ordering</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f4f4f4;
+}
+
+header{
+background:#d62828;
+color:white;
+padding:20px;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(to right,#ffb703,#fb8500);
+padding:40px;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+padding:40px;
+}
+
+.card{
+background:white;
+width:250px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+overflow:hidden;
+transition:.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h2{
+padding:10px;
+text-align:center;
+}
+
+.price{
+color:#d62828;
+font-size:22px;
+font-weight:bold;
+text-align:center;
+}
+
+.card button{
+display:block;
+margin:15px auto;
+padding:10px 20px;
+border:none;
+background:#d62828;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+.card button:hover{
+background:black;
+}
+
+#cart{
+background:white;
+margin:30px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+#cart h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+#cartItems{
+margin-bottom:20px;
+}
+
+#total{
+font-size:22px;
+font-weight:bold;
+text-align:center;
+color:#d62828;
+}
+
+.place{
+display:block;
+margin:20px auto;
+padding:12px 30px;
+background:green;
+color:white;
+border:none;
+font-size:18px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.place:hover{
+background:#14532d;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#222;
+color:white;
+margin-top:30px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+🍗 QuickBite
+</header>
+
+<section class="hero">
+
+<h1>Delicious Food Delivered Fast!</h1>
+
+<p>Order your favorite meals now.</p>
+
+</section>
+
+<div class="container">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+
+<h2>Chicken Burger</h2>
+
+<p class="price">₹150</p>
+
+<button onclick="addToCart('Chicken Burger',150)">
+Add to Cart
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+
+<h2>Pizza</h2>
+
+<p class="price">₹299</p>
+
+<button onclick="addToCart('Pizza',299)">
+Add to Cart
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500">
+
+<h2>French Fries</h2>
+
+<p class="price">₹99</p>
+
+<button onclick="addToCart('French Fries',99)">
+Add to Cart
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500">
+
+<h2>Cold Drink</h2>
+
+<p class="price">₹60</p>
+
+<button onclick="addToCart('Cold Drink',60)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div id="cart">
+
+<h2>🛒 Your Cart</h2>
+
+<div id="cartItems"></div>
+
+<div id="total">Total : ₹0</div>
+
+<button class="place" onclick="placeOrder()">
+Place Order
+</button>
+
+</div>
+
+<footer>
+
+QuickBite © 2026
+
+</footer>
+
+<script src="order_backend.js"></script>
+
+</body>
+</html>
