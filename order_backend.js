@@ -52,3 +52,4 @@ function placeOrder(){
     displayCart();
 
 }
+console.log("Order backend loaded successfully.");
